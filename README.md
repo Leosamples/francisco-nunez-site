@@ -21,4 +21,4 @@ cp .env.example .env.local
 npm run dev
 ```
 
-The launch-updates form and the format buttons are visual placeholders for now; neither is wired to an email platform or a distributor.
+The updates form is a visual placeholder for now; it is not wired to an email platform. Every purchase button links to the book on Amazon (`buy` in `src/content/book.ts`).

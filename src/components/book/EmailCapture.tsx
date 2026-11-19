@@ -7,7 +7,7 @@ import { Reveal } from "@/components/site/Reveal";
 // The field is disabled so visitors can't type an address that goes nowhere.
 export function EmailCapture() {
   return (
-    <ArticleSection id="updates" label="Launch updates">
+    <ArticleSection id="updates" label="Updates">
       <Reveal>
         <h2 className="font-serif text-3xl leading-tight font-medium text-balance text-paper sm:text-4xl">
           {emailCapture.heading}

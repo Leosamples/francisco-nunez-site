@@ -1,9 +1,8 @@
-import { book, preorder, releaseParty } from "@/content/book";
+import { book, buy } from "@/content/book";
 import { ButtonLink } from "@/components/site/Button";
 import { Container } from "@/components/site/Container";
 import { Eyebrow } from "@/components/site/SectionHeading";
 import { BookCuboid } from "./BookCuboid";
-import { CashAppQr } from "./Preorder";
 import { FlashlightField } from "./FlashlightField";
 import { withLaser } from "./LaserWord";
 
@@ -30,19 +29,7 @@ export function Hero() {
           <p className="mt-8 font-sans text-sm text-muted">
             By <span className="text-paper">{book.author}</span>
           </p>
-          <a
-            href="#preorder"
-            className="mt-6 inline-flex flex-wrap items-baseline gap-x-3 gap-y-1 border-l-2 border-red pl-4 font-sans text-sm text-paper/85 transition hover:text-amber"
-          >
-            <span className="text-[0.6875rem] font-semibold tracking-[0.2em] text-amber uppercase">Release party</span>
-            <span>
-              {releaseParty.date} · {releaseParty.time} · {releaseParty.venue}
-            </span>
-          </a>
-          <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4">
-            <ButtonLink href={preorder.href} size="lg">
-              Get The Book
-            </ButtonLink>
+          <div className="mt-12">
             <a
               href="#excerpt"
               className="font-sans text-sm font-semibold text-paper underline decoration-red underline-offset-8 transition hover:decoration-amber"
@@ -51,19 +38,12 @@ export function Hero() {
             </a>
           </div>
         </div>
-        {/* the book with its order button + QR beneath: one pairing, side by side
-            from sm up, stacked on phones */}
+        {/* the book with its Amazon button directly beneath: the focal pairing */}
         <div className="flex flex-col items-center">
           <BookCuboid />
-          <div className="flex flex-col items-center gap-8 sm:flex-row sm:items-center">
-            <div className="max-w-60 text-center sm:text-left">
-              <ButtonLink href={preorder.href} size="md">
-                {preorder.cta}
-              </ButtonLink>
-              <p className="mt-4 font-serif text-base text-muted italic">{preorder.instruction}</p>
-            </div>
-            <CashAppQr size={112} />
-          </div>
+          <ButtonLink href={buy.href} size="lg" className="mt-2">
+            {buy.cta}
+          </ButtonLink>
         </div>
       </Container>
     </section>

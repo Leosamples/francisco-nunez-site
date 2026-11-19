@@ -1,4 +1,4 @@
-import { funnelNav, preorder } from "@/content/book";
+import { buy, funnelNav } from "@/content/book";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteNav } from "@/components/site/SiteNav";
 import { AboutAuthor } from "./AboutAuthor";
@@ -8,11 +8,10 @@ import { ChapterMarquee } from "./ChapterMarquee";
 import { EmailCapture } from "./EmailCapture";
 import { Excerpt } from "./Excerpt";
 import { FocusFramework } from "./FocusFramework";
-import { FormatCards } from "./FormatCards";
+import { GetTheBook } from "./GetTheBook";
 import { Hero } from "./Hero";
 import { Introduction } from "./Introduction";
 import { LaserShow } from "./LaserShow";
-import { Preorder } from "./Preorder";
 import { PullQuote } from "./PullQuote";
 
 /**
@@ -22,11 +21,10 @@ import { PullQuote } from "./PullQuote";
 export function BookFunnel() {
   return (
     <>
-      <SiteNav links={funnelNav} cta={{ label: "Get The Book", href: preorder.href }} />
+      <SiteNav links={funnelNav} cta={{ label: buy.cta, href: buy.href }} />
       {/* z-10: above the fixed laser layer (z-0) */}
       <main className="relative z-10">
         <Hero />
-        <Preorder id="preorder" order={false} />
         <ChapterMarquee />
         <Introduction />
         <AuthorNote />
@@ -35,8 +33,7 @@ export function BookFunnel() {
         <ChapterList />
         <FocusFramework />
         <AboutAuthor />
-        <FormatCards />
-        <Preorder id="rsvp" numeral="VIII" />
+        <GetTheBook />
         <EmailCapture />
       </main>
       <SiteFooter links={funnelNav} />

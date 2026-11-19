@@ -207,44 +207,15 @@ export const author = {
 
 };
 
-export type Format = {
-  name: string;
-  price: string;
-  note: string;
-  /** Distributor link. `null` until the URL is final — the card shows an inert "Coming soon" label. */
-  href: string | null;
-};
-
-export const formats: Format[] = [
-  { name: "Paperback", price: "$14.99", note: "The classic. Mark it up.", href: null },
-  { name: "Ebook", price: "$12.99", note: "Read it anywhere, tonight.", href: null },
-  { name: "Hardcover", price: "$18.99", note: "Built for the shelf.", href: null },
-];
-
 export const emailCapture = {
-  heading: "Not ready yet? Get launch updates.",
-  body: "Release dates, early excerpts, and first word when the book goes live. No noise.",
+  heading: "Stay in the loop.",
+  body: "New excerpts, talks, and first word on what Francisco does next. No noise.",
 };
 
-// Event details from the release-party poster ("Cinematic Book Release Party Poster.png").
-export const releaseParty = {
-  heading: "You’re invited.",
-  body: "Join us for the official book release party for The Source Code to Focus — an evening of meaningful conversation, community, and inspiration. Come connect, celebrate, and be part of a movement toward greater focus, clarity, and execution.",
-  date: "Tue, Oct 27",
-  time: "6–10 PM",
-  venue: "Hazel — National Landing",
-  address: "3030 Potomac Avenue, Arlington, VA 22202",
-  mapHref: "https://maps.google.com/?q=Hazel+National+Landing,+3030+Potomac+Avenue,+Arlington,+VA+22202",
-  extras: ["Featuring Sounds By Tre", "Finger food / small plates"],
-};
-
-export const preorder = {
-  cta: "Pre-Order / RSVP — $25",
-  includes: "Includes event RSVP, a signed copy of the book, and a personal message from Francisco.",
-  // Cash App's universal link: opens the app on phones, the web page on desktop.
-  href: "https://cash.app/$francisconunez",
-  qr: "/images/cashapp-qr.svg",
-  instruction: "Leave your full name in the Cash App payment note so we can match your RSVP.",
+/** Amazon is the only place to buy the book. */
+export const buy = {
+  cta: "Buy on Amazon",
+  href: "https://www.amazon.com/dp/B0HR44BC3C",
 };
 
 /**
