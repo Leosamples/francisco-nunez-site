@@ -15,7 +15,7 @@ export function SiteFooter({ links = [] }: { links?: NavItem[] }) {
             <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
               {links.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href} className="transition hover:text-amber">
+                  <a href={l.href} className="inline-block py-1 transition hover:text-amber">
                     {l.label}
                   </a>
                 </li>
@@ -25,9 +25,14 @@ export function SiteFooter({ links = [] }: { links?: NavItem[] }) {
         )}
       </Container>
       <Container className="border-t border-ink-line py-6">
-        <p className="text-xs text-muted">
-          © {new Date().getFullYear()} {site.name}. All rights reserved.
-        </p>
+        <div className="flex flex-col gap-2 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
+          <p>
+            © {new Date().getFullYear()} {site.name}. All rights reserved.
+          </p>
+          <a href="/accessibility" className="inline-block py-1 transition hover:text-amber">
+            Accessibility
+          </a>
+        </div>
       </Container>
     </footer>
   );

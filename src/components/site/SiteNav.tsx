@@ -49,7 +49,7 @@ export function SiteNav({ links = [], cta }: { links?: NavItem[]; cta?: NavItem 
               <ul className="flex gap-7 text-sm font-semibold text-muted">
                 {links.map((l) => (
                   <li key={l.href}>
-                    <a href={l.href} className="transition hover:text-paper">
+                    <a href={l.href} className="inline-block py-1.5 transition hover:text-paper">
                       {l.label}
                     </a>
                   </li>

@@ -21,9 +21,10 @@ import { PullQuote } from "./PullQuote";
 export function BookFunnel() {
   return (
     <>
+      <a href="#main" className="skip-link">Skip to content</a>
       <SiteNav links={funnelNav} cta={{ label: buy.cta, href: buy.href }} />
       {/* z-10: above the fixed laser layer (z-0) */}
-      <main className="relative z-10">
+      <main id="main" tabIndex={-1} className="relative z-10 outline-none">
         <Hero />
         <ChapterMarquee />
         <Introduction />

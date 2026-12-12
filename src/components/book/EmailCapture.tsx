@@ -24,10 +24,11 @@ export function EmailCapture() {
             placeholder="you@example.com"
             className="min-w-0 flex-1 cursor-default rounded-[3px] border border-ink-line bg-transparent px-4 py-3 font-sans text-paper placeholder:text-muted/70"
           />
-          <span aria-disabled="true" className={`${buttonClass("primary", "md")} cursor-default`}>
+          <span aria-hidden="true" className={`${buttonClass("primary", "md")} cursor-default opacity-70`}>
             Notify me
           </span>
         </div>
+        <p className="mt-3 text-sm text-muted">Email sign-up opens soon.</p>
       </Reveal>
     </ArticleSection>
   );

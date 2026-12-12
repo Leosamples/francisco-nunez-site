@@ -12,16 +12,16 @@ export function FocusFramework() {
         </Reveal>
         <ol className="space-y-6 pt-4">
           {disciplines.map((d, i) => (
-            <Reveal key={d.title}>
-              <li className="grid grid-cols-[2.25rem_1fr]">
+            <li key={d.title}>
+              <Reveal className="grid grid-cols-[2.25rem_1fr]">
                 <span className="pt-1.5 font-sans text-xs font-semibold text-amber tabular-nums">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <p>
                   <span className="font-semibold text-paper">{d.title}.</span> {d.body}
                 </p>
-              </li>
-            </Reveal>
+              </Reveal>
+            </li>
           ))}
         </ol>
       </Prose>

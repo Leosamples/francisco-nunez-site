@@ -32,7 +32,7 @@ export function Hero() {
           <div className="mt-12">
             <a
               href="#excerpt"
-              className="font-sans text-sm font-semibold text-paper underline decoration-red underline-offset-8 transition hover:decoration-amber"
+              className="inline-block py-1.5 font-sans text-sm font-semibold text-paper underline decoration-red underline-offset-8 transition hover:decoration-amber"
             >
               Read an excerpt
             </a>
